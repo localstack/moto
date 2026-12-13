@@ -1812,6 +1812,10 @@
   "Location": "eu-west-3"
  },
  {
+  "InstanceType": "p5.48xlarge",
+  "Location": "eu-west-3"
+ },
+ {
   "InstanceType": "p6-b200.48xlarge",
   "Location": "eu-west-3"
  },
