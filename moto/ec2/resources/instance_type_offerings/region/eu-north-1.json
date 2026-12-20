@@ -1792,6 +1792,54 @@
   "Location": "eu-north-1"
  },
  {
+  "InstanceType": "m8a.12xlarge",
+  "Location": "eu-north-1"
+ },
+ {
+  "InstanceType": "m8a.16xlarge",
+  "Location": "eu-north-1"
+ },
+ {
+  "InstanceType": "m8a.24xlarge",
+  "Location": "eu-north-1"
+ },
+ {
+  "InstanceType": "m8a.2xlarge",
+  "Location": "eu-north-1"
+ },
+ {
+  "InstanceType": "m8a.48xlarge",
+  "Location": "eu-north-1"
+ },
+ {
+  "InstanceType": "m8a.4xlarge",
+  "Location": "eu-north-1"
+ },
+ {
+  "InstanceType": "m8a.8xlarge",
+  "Location": "eu-north-1"
+ },
+ {
+  "InstanceType": "m8a.large",
+  "Location": "eu-north-1"
+ },
+ {
+  "InstanceType": "m8a.medium",
+  "Location": "eu-north-1"
+ },
+ {
+  "InstanceType": "m8a.metal-24xl",
+  "Location": "eu-north-1"
+ },
+ {
+  "InstanceType": "m8a.metal-48xl",
+  "Location": "eu-north-1"
+ },
+ {
+  "InstanceType": "m8a.xlarge",
+  "Location": "eu-north-1"
+ },
+ {
   "InstanceType": "m8g.12xlarge",
   "Location": "eu-north-1"
  },

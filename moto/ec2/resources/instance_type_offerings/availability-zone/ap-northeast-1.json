@@ -1,29 +1,5 @@
 [
  {
-  "InstanceType": "a1.2xlarge",
-  "Location": "ap-northeast-1a"
- },
- {
-  "InstanceType": "a1.4xlarge",
-  "Location": "ap-northeast-1a"
- },
- {
-  "InstanceType": "a1.large",
-  "Location": "ap-northeast-1a"
- },
- {
-  "InstanceType": "a1.medium",
-  "Location": "ap-northeast-1a"
- },
- {
-  "InstanceType": "a1.metal",
-  "Location": "ap-northeast-1a"
- },
- {
-  "InstanceType": "a1.xlarge",
-  "Location": "ap-northeast-1a"
- },
- {
   "InstanceType": "c1.medium",
   "Location": "ap-northeast-1a"
  },
@@ -1373,6 +1349,30 @@
  },
  {
   "InstanceType": "g6f.xlarge",
+  "Location": "ap-northeast-1a"
+ },
+ {
+  "InstanceType": "g7.12xlarge",
+  "Location": "ap-northeast-1a"
+ },
+ {
+  "InstanceType": "g7.24xlarge",
+  "Location": "ap-northeast-1a"
+ },
+ {
+  "InstanceType": "g7.2xlarge",
+  "Location": "ap-northeast-1a"
+ },
+ {
+  "InstanceType": "g7.48xlarge",
+  "Location": "ap-northeast-1a"
+ },
+ {
+  "InstanceType": "g7.4xlarge",
+  "Location": "ap-northeast-1a"
+ },
+ {
+  "InstanceType": "g7.8xlarge",
   "Location": "ap-northeast-1a"
  },
  {
@@ -3168,6 +3168,10 @@
   "Location": "ap-northeast-1a"
  },
  {
+  "InstanceType": "p6-b300.48xlarge",
+  "Location": "ap-northeast-1a"
+ },
+ {
   "InstanceType": "r3.2xlarge",
   "Location": "ap-northeast-1a"
  },
@@ -4520,6 +4524,26 @@
   "Location": "ap-northeast-1a"
  },
  {
+  "InstanceType": "t9g.medium",
+  "Location": "ap-northeast-1a"
+ },
+ {
+  "InstanceType": "t9g.micro",
+  "Location": "ap-northeast-1a"
+ },
+ {
+  "InstanceType": "t9g.nano",
+  "Location": "ap-northeast-1a"
+ },
+ {
+  "InstanceType": "t9g.small",
+  "Location": "ap-northeast-1a"
+ },
+ {
+  "InstanceType": "trn2.48xlarge",
+  "Location": "ap-northeast-1a"
+ },
+ {
   "InstanceType": "u-3tb1.56xlarge",
   "Location": "ap-northeast-1a"
  },
@@ -4533,18 +4557,6 @@
  },
  {
   "InstanceType": "u7i-6tb.112xlarge",
-  "Location": "ap-northeast-1a"
- },
- {
-  "InstanceType": "vt1.24xlarge",
-  "Location": "ap-northeast-1a"
- },
- {
-  "InstanceType": "vt1.3xlarge",
-  "Location": "ap-northeast-1a"
- },
- {
-  "InstanceType": "vt1.6xlarge",
   "Location": "ap-northeast-1a"
  },
  {
@@ -7824,6 +7836,10 @@
   "Location": "ap-northeast-1c"
  },
  {
+  "InstanceType": "p6-b300.48xlarge",
+  "Location": "ap-northeast-1c"
+ },
+ {
   "InstanceType": "r3.2xlarge",
   "Location": "ap-northeast-1c"
  },
@@ -9116,6 +9132,26 @@
   "Location": "ap-northeast-1c"
  },
  {
+  "InstanceType": "t9g.medium",
+  "Location": "ap-northeast-1c"
+ },
+ {
+  "InstanceType": "t9g.micro",
+  "Location": "ap-northeast-1c"
+ },
+ {
+  "InstanceType": "t9g.nano",
+  "Location": "ap-northeast-1c"
+ },
+ {
+  "InstanceType": "t9g.small",
+  "Location": "ap-northeast-1c"
+ },
+ {
+  "InstanceType": "trn2.48xlarge",
+  "Location": "ap-northeast-1c"
+ },
+ {
   "InstanceType": "u-3tb1.56xlarge",
   "Location": "ap-northeast-1c"
  },
@@ -9350,30 +9386,6 @@
  {
   "InstanceType": "z1d.xlarge",
   "Location": "ap-northeast-1c"
- },
- {
-  "InstanceType": "a1.2xlarge",
-  "Location": "ap-northeast-1d"
- },
- {
-  "InstanceType": "a1.4xlarge",
-  "Location": "ap-northeast-1d"
- },
- {
-  "InstanceType": "a1.large",
-  "Location": "ap-northeast-1d"
- },
- {
-  "InstanceType": "a1.medium",
-  "Location": "ap-northeast-1d"
- },
- {
-  "InstanceType": "a1.metal",
-  "Location": "ap-northeast-1d"
- },
- {
-  "InstanceType": "a1.xlarge",
-  "Location": "ap-northeast-1d"
  },
  {
   "InstanceType": "c4.2xlarge",
@@ -10565,6 +10577,30 @@
  },
  {
   "InstanceType": "g5g.xlarge",
+  "Location": "ap-northeast-1d"
+ },
+ {
+  "InstanceType": "g7.12xlarge",
+  "Location": "ap-northeast-1d"
+ },
+ {
+  "InstanceType": "g7.24xlarge",
+  "Location": "ap-northeast-1d"
+ },
+ {
+  "InstanceType": "g7.2xlarge",
+  "Location": "ap-northeast-1d"
+ },
+ {
+  "InstanceType": "g7.48xlarge",
+  "Location": "ap-northeast-1d"
+ },
+ {
+  "InstanceType": "g7.4xlarge",
+  "Location": "ap-northeast-1d"
+ },
+ {
+  "InstanceType": "g7.8xlarge",
   "Location": "ap-northeast-1d"
  },
  {
@@ -13533,6 +13569,26 @@
  },
  {
   "InstanceType": "t8i.small",
+  "Location": "ap-northeast-1d"
+ },
+ {
+  "InstanceType": "t9g.medium",
+  "Location": "ap-northeast-1d"
+ },
+ {
+  "InstanceType": "t9g.micro",
+  "Location": "ap-northeast-1d"
+ },
+ {
+  "InstanceType": "t9g.nano",
+  "Location": "ap-northeast-1d"
+ },
+ {
+  "InstanceType": "t9g.small",
+  "Location": "ap-northeast-1d"
+ },
+ {
+  "InstanceType": "trn2.48xlarge",
   "Location": "ap-northeast-1d"
  },
  {
