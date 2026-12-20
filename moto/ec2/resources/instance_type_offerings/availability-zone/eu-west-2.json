@@ -1916,6 +1916,54 @@
   "Location": "eu-west-2a"
  },
  {
+  "InstanceType": "m8a.12xlarge",
+  "Location": "eu-west-2a"
+ },
+ {
+  "InstanceType": "m8a.16xlarge",
+  "Location": "eu-west-2a"
+ },
+ {
+  "InstanceType": "m8a.24xlarge",
+  "Location": "eu-west-2a"
+ },
+ {
+  "InstanceType": "m8a.2xlarge",
+  "Location": "eu-west-2a"
+ },
+ {
+  "InstanceType": "m8a.48xlarge",
+  "Location": "eu-west-2a"
+ },
+ {
+  "InstanceType": "m8a.4xlarge",
+  "Location": "eu-west-2a"
+ },
+ {
+  "InstanceType": "m8a.8xlarge",
+  "Location": "eu-west-2a"
+ },
+ {
+  "InstanceType": "m8a.large",
+  "Location": "eu-west-2a"
+ },
+ {
+  "InstanceType": "m8a.medium",
+  "Location": "eu-west-2a"
+ },
+ {
+  "InstanceType": "m8a.metal-24xl",
+  "Location": "eu-west-2a"
+ },
+ {
+  "InstanceType": "m8a.metal-48xl",
+  "Location": "eu-west-2a"
+ },
+ {
+  "InstanceType": "m8a.xlarge",
+  "Location": "eu-west-2a"
+ },
+ {
   "InstanceType": "m8g.12xlarge",
   "Location": "eu-west-2a"
  },
@@ -4016,6 +4064,30 @@
   "Location": "eu-west-2b"
  },
  {
+  "InstanceType": "g7.12xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "g7.24xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "g7.2xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "g7.48xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "g7.4xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "g7.8xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
   "InstanceType": "gr6.4xlarge",
   "Location": "eu-west-2b"
  },
@@ -4941,6 +5013,54 @@
  },
  {
   "InstanceType": "m7i.xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "m8a.12xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "m8a.16xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "m8a.24xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "m8a.2xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "m8a.48xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "m8a.4xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "m8a.8xlarge",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "m8a.large",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "m8a.medium",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "m8a.metal-24xl",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "m8a.metal-48xl",
+  "Location": "eu-west-2b"
+ },
+ {
+  "InstanceType": "m8a.xlarge",
   "Location": "eu-west-2b"
  },
  {
@@ -7069,6 +7189,30 @@
  },
  {
   "InstanceType": "g6.xlarge",
+  "Location": "eu-west-2c"
+ },
+ {
+  "InstanceType": "g7.12xlarge",
+  "Location": "eu-west-2c"
+ },
+ {
+  "InstanceType": "g7.24xlarge",
+  "Location": "eu-west-2c"
+ },
+ {
+  "InstanceType": "g7.2xlarge",
+  "Location": "eu-west-2c"
+ },
+ {
+  "InstanceType": "g7.48xlarge",
+  "Location": "eu-west-2c"
+ },
+ {
+  "InstanceType": "g7.4xlarge",
+  "Location": "eu-west-2c"
+ },
+ {
+  "InstanceType": "g7.8xlarge",
   "Location": "eu-west-2c"
  },
  {
