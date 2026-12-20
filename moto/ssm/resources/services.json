@@ -50,6 +50,41 @@
               }
             }
           },
+          "abuse-signal": {
+            "Value": "abuse-signal",
+            "longName": {
+              "Value": "AWS Abuse Signal API"
+            },
+            "regions": {
+              "eu-west-2": {
+                "Value": "eu-west-2",
+                "endpoint": {
+                  "Value": "abuse.eu-west-2.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-east-1": {
+                "Value": "us-east-1",
+                "endpoint": {
+                  "Value": "abuse.us-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-west-2": {
+                "Value": "us-west-2",
+                "endpoint": {
+                  "Value": "abuse.us-west-2.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              }
+            }
+          },
           "accessanalyzer": {
             "Value": "accessanalyzer",
             "longName": {
@@ -348,6 +383,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "access-analyzer.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "access-analyzer.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -712,6 +756,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "account.us-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -756,10 +809,28 @@
               "Value": "Account Access"
             },
             "regions": {
+              "af-south-1": {
+                "Value": "af-south-1",
+                "endpoint": {
+                  "Value": "account-access.af-south-1.api.aws"
+                }
+              },
+              "ap-south-2": {
+                "Value": "ap-south-2",
+                "endpoint": {
+                  "Value": "account-access.ap-south-2.api.aws"
+                }
+              },
               "ap-southeast-1": {
                 "Value": "ap-southeast-1",
                 "endpoint": {
                   "Value": "account-access.ap-southeast-1.api.aws"
+                }
+              },
+              "ap-southeast-4": {
+                "Value": "ap-southeast-4",
+                "endpoint": {
+                  "Value": "account-access.ap-southeast-4.api.aws"
                 }
               },
               "us-east-1": {
@@ -1077,6 +1148,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "acm.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "acm.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -1439,6 +1519,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "acm-pca.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "https"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "acm-pca.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "https"
@@ -2318,6 +2407,68 @@
               }
             }
           },
+          "amplifygen3": {
+            "Value": "amplifygen3",
+            "longName": {
+              "Value": "AWS Amplify Gen 3"
+            },
+            "regions": {
+              "ap-northeast-1": {
+                "Value": "ap-northeast-1",
+                "endpoint": {
+                  "Value": "amplifygen3.ap-northeast-1.api.aws"
+                }
+              },
+              "ap-south-1": {
+                "Value": "ap-south-1",
+                "endpoint": {
+                  "Value": "amplifygen3.ap-south-1.api.aws"
+                }
+              },
+              "ap-southeast-2": {
+                "Value": "ap-southeast-2",
+                "endpoint": {
+                  "Value": "amplifygen3.ap-southeast-2.api.aws"
+                }
+              },
+              "eu-north-1": {
+                "Value": "eu-north-1",
+                "endpoint": {
+                  "Value": "amplifygen3.eu-north-1.api.aws"
+                }
+              },
+              "eu-west-1": {
+                "Value": "eu-west-1",
+                "endpoint": {
+                  "Value": "amplifygen3.eu-west-1.api.aws"
+                }
+              },
+              "eu-west-2": {
+                "Value": "eu-west-2",
+                "endpoint": {
+                  "Value": "amplifygen3.eu-west-2.api.aws"
+                }
+              },
+              "us-east-1": {
+                "Value": "us-east-1",
+                "endpoint": {
+                  "Value": "amplifygen3.us-east-1.api.aws"
+                }
+              },
+              "us-east-2": {
+                "Value": "us-east-2",
+                "endpoint": {
+                  "Value": "amplifygen3.us-east-2.api.aws"
+                }
+              },
+              "us-west-2": {
+                "Value": "us-west-2",
+                "endpoint": {
+                  "Value": "amplifygen3.us-west-2.api.aws"
+                }
+              }
+            }
+          },
           "amplifyuibuilder": {
             "Value": "amplifyuibuilder",
             "longName": {
@@ -2798,6 +2949,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "apigateway.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "apigateway.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -3598,6 +3758,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "appconfig.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -3952,6 +4121,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "appconfigdata.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "appconfigdata.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -5074,6 +5252,23 @@
                 "Value": "us-west-2",
                 "endpoint": {
                   "Value": "appmesh.us-west-2.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              }
+            }
+          },
+          "appmonetization": {
+            "Value": "appmonetization",
+            "longName": {
+              "Value": "AWS App Monetization"
+            },
+            "regions": {
+              "us-east-2": {
+                "Value": "us-east-2",
+                "endpoint": {
+                  "Value": "appmonetization.us-east-2.api.aws"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -6355,6 +6550,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "arc-zonal-shift.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -6519,6 +6723,9 @@
               "sa-east-1": {
                 "Value": "sa-east-1"
               },
+              "sa-west-1": {
+                "Value": "sa-west-1"
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -6548,6 +6755,59 @@
               },
               "us-west-2": {
                 "Value": "us-west-2"
+              }
+            }
+          },
+          "assurance": {
+            "Value": "assurance",
+            "longName": {
+              "Value": "AWS Assurance"
+            },
+            "regions": {
+              "ap-northeast-1": {
+                "Value": "ap-northeast-1",
+                "endpoint": {
+                  "Value": "assurance.ap-northeast-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "ap-southeast-2": {
+                "Value": "ap-southeast-2",
+                "endpoint": {
+                  "Value": "assurance.ap-southeast-2.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "eu-west-1": {
+                "Value": "eu-west-1",
+                "endpoint": {
+                  "Value": "assurance.eu-west-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-east-1": {
+                "Value": "us-east-1",
+                "endpoint": {
+                  "Value": "assurance.us-east-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-west-2": {
+                "Value": "us-west-2",
+                "endpoint": {
+                  "Value": "assurance.us-west-2.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
               }
             }
           },
@@ -7457,6 +7717,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "rds.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -7814,6 +8083,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "autoscaling.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS, HTTP"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "autoscaling.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS, HTTP"
@@ -8272,6 +8550,9 @@
                   "Value": "HTTPS, HTTP"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1"
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -8694,6 +8975,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "backup.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "backup.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -9271,6 +9561,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "batch.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "batch.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -10163,6 +10462,15 @@
               "Value": "AWS Billing Conductor"
             },
             "regions": {
+              "cn-northwest-1": {
+                "Value": "cn-northwest-1",
+                "endpoint": {
+                  "Value": "billingconductor.cn-northwest-1.amazonaws.com.cn"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -11637,6 +11945,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "cloudcontrolapi.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -11954,6 +12271,167 @@
               }
             }
           },
+          "cloudextensions": {
+            "Value": "cloudextensions",
+            "longName": {
+              "Value": "AWS Cloud Extensions"
+            },
+            "regions": {
+              "ap-northeast-1": {
+                "Value": "ap-northeast-1",
+                "endpoint": {
+                  "Value": "cloudextensions.ap-northeast-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "ap-northeast-2": {
+                "Value": "ap-northeast-2",
+                "endpoint": {
+                  "Value": "cloudextensions.ap-northeast-2.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "ap-northeast-3": {
+                "Value": "ap-northeast-3",
+                "endpoint": {
+                  "Value": "cloudextensions.ap-northeast-3.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "ap-south-1": {
+                "Value": "ap-south-1",
+                "endpoint": {
+                  "Value": "cloudextensions.ap-south-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "ap-southeast-1": {
+                "Value": "ap-southeast-1",
+                "endpoint": {
+                  "Value": "cloudextensions.ap-southeast-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "ap-southeast-2": {
+                "Value": "ap-southeast-2",
+                "endpoint": {
+                  "Value": "cloudextensions.ap-southeast-2.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "ca-central-1": {
+                "Value": "ca-central-1",
+                "endpoint": {
+                  "Value": "cloudextensions.ca-central-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "eu-central-1": {
+                "Value": "eu-central-1",
+                "endpoint": {
+                  "Value": "cloudextensions.eu-central-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "eu-north-1": {
+                "Value": "eu-north-1",
+                "endpoint": {
+                  "Value": "cloudextensions.eu-north-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "eu-west-1": {
+                "Value": "eu-west-1",
+                "endpoint": {
+                  "Value": "cloudextensions.eu-west-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "eu-west-2": {
+                "Value": "eu-west-2",
+                "endpoint": {
+                  "Value": "cloudextensions.eu-west-2.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "eu-west-3": {
+                "Value": "eu-west-3",
+                "endpoint": {
+                  "Value": "cloudextensions.eu-west-3.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-east-1": {
+                "Value": "sa-east-1",
+                "endpoint": {
+                  "Value": "cloudextensions.sa-east-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-east-1": {
+                "Value": "us-east-1",
+                "endpoint": {
+                  "Value": "cloudextensions.us-east-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-east-2": {
+                "Value": "us-east-2",
+                "endpoint": {
+                  "Value": "cloudextensions.us-east-2.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-west-1": {
+                "Value": "us-west-1",
+                "endpoint": {
+                  "Value": "cloudextensions.us-west-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-west-2": {
+                "Value": "us-west-2",
+                "endpoint": {
+                  "Value": "cloudextensions.us-west-2.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              }
+            }
+          },
           "cloudformation": {
             "Value": "cloudformation",
             "longName": {
@@ -12255,6 +12733,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "cloudformation.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "cloudformation.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -12568,6 +13055,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "eusc-de-east-1": {
+                "Value": "eusc-de-east-1",
+                "endpoint": {
+                  "Value": "cloudfront.amazonaws.eu"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "il-central-1": {
                 "Value": "il-central-1",
                 "endpoint": {
@@ -12606,6 +13102,15 @@
               },
               "sa-east-1": {
                 "Value": "sa-east-1",
+                "endpoint": {
+                  "Value": "cloudfront.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
                 "endpoint": {
                   "Value": "cloudfront.amazonaws.com"
                 },
@@ -13683,6 +14188,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "cloudtrail.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -14255,6 +14769,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "monitoring.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS, HTTP"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "monitoring.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS, HTTP"
@@ -15101,6 +15624,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "eusc-de-east-1": {
+                "Value": "eusc-de-east-1",
+                "endpoint": {
+                  "Value": "codecommit.eusc-de-east-1.amazonaws.eu"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "il-central-1": {
                 "Value": "il-central-1",
                 "endpoint": {
@@ -15302,6 +15834,15 @@
                 "Value": "eu-west-3",
                 "endpoint": {
                   "Value": "codeconnections.eu-west-3.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "eusc-de-east-1": {
+                "Value": "eusc-de-east-1",
+                "endpoint": {
+                  "Value": "codeconnections.eusc-de-east-1.amazonaws.eu"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -15673,6 +16214,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "codedeploy.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "codedeploy.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -16368,6 +16918,15 @@
                 "Value": "eu-west-3",
                 "endpoint": {
                   "Value": "codestar-connections.eu-west-3.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "eusc-de-east-1": {
+                "Value": "eusc-de-east-1",
+                "endpoint": {
+                  "Value": "codestar-connections.eusc-de-east-1.amazonaws.eu"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -18407,6 +18966,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "config.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "config.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -20542,6 +21110,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "datasync.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -21915,6 +22492,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "directconnect.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -22348,6 +22934,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "dlm.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -22705,6 +23300,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "dms.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "dms.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -23393,6 +23997,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "drs.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "drs.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -24313,6 +24926,15 @@
                   "Value": "HTTPS, HTTP"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "dynamodb.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS, HTTP"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -24667,6 +25289,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "streams.dynamodb.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS, HTTP"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "streams.dynamodb.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS, HTTP"
@@ -25034,6 +25665,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "ec2.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -25396,6 +26036,15 @@
                   "Value": "HTTPS, HTTP"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "ec2.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -25753,6 +26402,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "ecr.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "ecr.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -26146,6 +26804,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "ecs.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -26503,6 +27170,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "elasticfilesystem.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "elasticfilesystem.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -26870,6 +27546,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "eks.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -27197,6 +27882,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "eks-auth.sa-east-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "eks-auth.sa-west-1.api.aws"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -27559,6 +28253,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "elasticache.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "elasticache.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -28261,6 +28964,15 @@
                   "Value": "HTTPS, HTTP"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "elasticloadbalancing.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -28676,6 +29388,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "elasticmapreduce.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -28931,6 +29652,15 @@
                 "Value": "eu-west-3",
                 "endpoint": {
                   "Value": "emr-containers.eu-west-3.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "eusc-de-east-1": {
+                "Value": "eusc-de-east-1",
+                "endpoint": {
+                  "Value": "emr-containers.eusc-de-east-1.amazonaws.eu"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -30081,6 +30811,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "es.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -30443,6 +31182,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "events.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -30503,6 +31251,17 @@
             "Value": "eventbridgev2",
             "longName": {
               "Value": "Amazon EventBridgeV2"
+            },
+            "regions": {
+              "eu-west-2": {
+                "Value": "eu-west-2",
+                "endpoint": {
+                  "Value": "eventsv2.eu-west-2.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              }
             }
           },
           "events": {
@@ -30803,6 +31562,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "events.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "events.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -31216,6 +31984,9 @@
               },
               "sa-east-1": {
                 "Value": "sa-east-1"
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1"
               },
               "us-east-1": {
                 "Value": "us-east-1"
@@ -35382,6 +36153,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "globalaccelerator.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -36905,6 +37685,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "iam.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -37262,6 +38051,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "sso.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "sso.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -37626,6 +38424,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "identitystore.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -37983,6 +38790,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "imagebuilder.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "imagebuilder.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -42480,6 +43296,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "kinesis.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -43404,6 +44229,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "kms.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -44123,6 +44957,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "lambda.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "lambda.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -45699,6 +46542,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "ap-southeast-6": {
+                "Value": "ap-southeast-6",
+                "endpoint": {
+                  "Value": "license-manager-user-subscriptions.ap-southeast-6.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "ap-southeast-7": {
                 "Value": "ap-southeast-7",
                 "endpoint": {
@@ -46382,6 +47234,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "logs.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "logs.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -47277,6 +48138,9 @@
               },
               "sa-east-1": {
                 "Value": "sa-east-1"
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1"
               },
               "us-east-1": {
                 "Value": "us-east-1",
@@ -51257,6 +52121,24 @@
                   "Value": "HTTPS"
                 }
               },
+              "us-gov-east-1": {
+                "Value": "us-gov-east-1",
+                "endpoint": {
+                  "Value": "api.airflow.us-gov-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-gov-west-1": {
+                "Value": "us-gov-west-1",
+                "endpoint": {
+                  "Value": "api.airflow.us-gov-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-west-1": {
                 "Value": "us-west-1",
                 "endpoint": {
@@ -52788,6 +53670,24 @@
                   "Value": "HTTPS"
                 }
               },
+              "us-gov-east-1": {
+                "Value": "us-gov-east-1",
+                "endpoint": {
+                  "Value": "network-security-manager.us-gov-east-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-gov-west-1": {
+                "Value": "us-gov-west-1",
+                "endpoint": {
+                  "Value": "network-security-manager.us-gov-west-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-west-1": {
                 "Value": "us-west-1",
                 "endpoint": {
@@ -53245,6 +54145,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "networkmanager.us-west-2.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -53406,10 +54315,37 @@
                   "Value": "HTTPS"
                 }
               },
+              "ap-southeast-5": {
+                "Value": "ap-southeast-5",
+                "endpoint": {
+                  "Value": "networkmonitor.ap-southeast-5.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "ap-southeast-7": {
+                "Value": "ap-southeast-7",
+                "endpoint": {
+                  "Value": "networkmonitor.ap-southeast-7.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "ca-central-1": {
                 "Value": "ca-central-1",
                 "endpoint": {
                   "Value": "networkmonitor.ca-central-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "ca-west-1": {
+                "Value": "ca-west-1",
+                "endpoint": {
+                  "Value": "networkmonitor.ca-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -53500,6 +54436,15 @@
                 "Value": "me-central-1",
                 "endpoint": {
                   "Value": "networkmonitor.me-central-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "mx-central-1": {
+                "Value": "mx-central-1",
+                "endpoint": {
+                  "Value": "networkmonitor.mx-central-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -54209,6 +55154,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "oam.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -54658,6 +55612,26 @@
               },
               "us-east-2": {
                 "Value": "us-east-2"
+              },
+              "us-west-2": {
+                "Value": "us-west-2"
+              }
+            }
+          },
+          "opensearchmemory": {
+            "Value": "opensearchmemory",
+            "longName": {
+              "Value": "Amazon OpenSearch Memory"
+            },
+            "regions": {
+              "ap-northeast-1": {
+                "Value": "ap-northeast-1"
+              },
+              "eu-central-1": {
+                "Value": "eu-central-1"
+              },
+              "us-east-1": {
+                "Value": "us-east-1"
               },
               "us-west-2": {
                 "Value": "us-west-2"
@@ -55387,6 +56361,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "organizations.us-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -55974,6 +56957,9 @@
               },
               "ap-southeast-2": {
                 "Value": "ap-southeast-2"
+              },
+              "ap-southeast-6": {
+                "Value": "ap-southeast-6"
               },
               "ca-central-1": {
                 "Value": "ca-central-1"
@@ -57249,6 +58235,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "pi.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "pi.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -58562,6 +59557,9 @@
               "sa-east-1": {
                 "Value": "sa-east-1"
               },
+              "sa-west-1": {
+                "Value": "sa-west-1"
+              },
               "us-east-1": {
                 "Value": "us-east-1"
               },
@@ -59351,6 +60349,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "ram.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -59705,6 +60712,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "rbin.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "rbin.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -60067,6 +61083,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "rds.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "rds.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -60582,6 +61607,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "redshift.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -60941,6 +61975,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "redshift-data.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -61286,6 +62329,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "redshift-serverless.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "redshift-serverless.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -62040,6 +63092,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "eusc-de-east-1": {
+                "Value": "eusc-de-east-1",
+                "endpoint": {
+                  "Value": "resource-explorer-2.eusc-de-east-1.amazonaws.eu"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "il-central-1": {
                 "Value": "il-central-1",
                 "endpoint": {
@@ -62080,6 +63141,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "resource-explorer-2.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "resource-explorer-2.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -62447,6 +63517,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "resource-groups.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -62801,6 +63880,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "tagging.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "tagging.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -63628,6 +64716,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "route53.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -63791,6 +64888,9 @@
               },
               "sa-east-1": {
                 "Value": "sa-east-1"
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1"
               },
               "us-east-1": {
                 "Value": "us-east-1"
@@ -64400,6 +65500,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "route53profiles.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -64754,6 +65863,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "route53resolver.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "route53resolver.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -65504,6 +66622,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "s3.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS, HTTP"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "s3.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS, HTTP"
@@ -67807,6 +68934,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "savingsplans.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -68161,6 +69297,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "scheduler.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "scheduler.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -68875,6 +70020,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "secretsmanager.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "secretsmanager.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -70308,6 +71462,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "servicequotas.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -71269,6 +72432,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "servicediscovery.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "servicediscovery.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -72503,6 +73675,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "sa-west-1.signin.aws.amazon.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -73418,6 +74599,15 @@
                   "Value": "HTTPS, HTTP"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "sns.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS, HTTP"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -74094,6 +75284,15 @@
                   "Value": "HTTPS, HTTP"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "sqs.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS, HTTP"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -74156,7 +75355,7 @@
               "Value": "AWS Systems Manager"
             },
             "marketingHomeURL": {
-              "Value": "https://aws.amazon.com/systems-manager/"
+              "Value": "https://aws.amazon.com/systems-manager"
             },
             "regions": {
               "af-south-1": {
@@ -74451,6 +75650,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "ssm.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "ssm.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -74876,6 +76084,24 @@
                   "Value": "HTTPS"
                 }
               },
+              "cn-north-1": {
+                "Value": "cn-north-1",
+                "endpoint": {
+                  "Value": "ssm-quicksetup.cn-north-1.amazonaws.com.cn"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "cn-northwest-1": {
+                "Value": "cn-northwest-1",
+                "endpoint": {
+                  "Value": "ssm-quicksetup.cn-northwest-1.amazonaws.com.cn"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "eu-central-1": {
                 "Value": "eu-central-1",
                 "endpoint": {
@@ -74943,6 +76169,24 @@
                 "Value": "us-east-2",
                 "endpoint": {
                   "Value": "ssm-quicksetup.us-east-2.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-gov-east-1": {
+                "Value": "us-gov-east-1",
+                "endpoint": {
+                  "Value": "ssm-quicksetup.us-gov-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-gov-west-1": {
+                "Value": "us-gov-west-1",
+                "endpoint": {
+                  "Value": "ssm-quicksetup.us-gov-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -75531,6 +76775,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "oidc.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -75580,6 +76833,23 @@
                 "Value": "us-west-2",
                 "endpoint": {
                   "Value": "oidc.us-west-2.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              }
+            }
+          },
+          "startups": {
+            "Value": "startups",
+            "longName": {
+              "Value": "AWS Startups"
+            },
+            "regions": {
+              "us-east-1": {
+                "Value": "us-east-1",
+                "endpoint": {
+                  "Value": "startups.us-east-1.api.aws"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -75888,6 +77158,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "states.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "states.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -76255,6 +77534,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "storagegateway.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -76609,6 +77897,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "sts.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "sts.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -76976,6 +78273,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "support.us-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -77320,6 +78626,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "supportauthz.sa-east-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "https"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "supportauthz.sa-west-1.api.aws"
                 },
                 "protocols": {
                   "Value": "https"
@@ -77692,6 +79007,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "swf.sa-west-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -78046,6 +79370,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "synthetics.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "synthetics.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -79757,6 +81090,9 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1"
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -80085,6 +81421,9 @@
               "sa-east-1": {
                 "Value": "sa-east-1"
               },
+              "sa-west-1": {
+                "Value": "sa-west-1"
+              },
               "us-east-1": {
                 "Value": "us-east-1"
               },
@@ -80264,6 +81603,24 @@
                   "Value": "HTTPS"
                 }
               },
+              "cn-north-1": {
+                "Value": "cn-north-1",
+                "endpoint": {
+                  "Value": "uxc.cn-north-1.api.amazonwebservices.com.cn"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "cn-northwest-1": {
+                "Value": "cn-northwest-1",
+                "endpoint": {
+                  "Value": "uxc.cn-northwest-1.api.amazonwebservices.com.cn"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "eu-central-1": {
                 "Value": "eu-central-1",
                 "endpoint": {
@@ -80363,6 +81720,15 @@
                   "Value": "HTTPS"
                 }
               },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "uxc.sa-west-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "us-east-1": {
                 "Value": "us-east-1",
                 "endpoint": {
@@ -80376,6 +81742,24 @@
                 "Value": "us-east-2",
                 "endpoint": {
                   "Value": "uxc.us-east-2.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-gov-east-1": {
+                "Value": "us-gov-east-1",
+                "endpoint": {
+                  "Value": "uxc.us-gov-east-1.api.aws"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "us-gov-west-1": {
+                "Value": "us-gov-west-1",
+                "endpoint": {
+                  "Value": "uxc.us-gov-west-1.api.aws"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -81231,6 +82615,9 @@
               "sa-east-1": {
                 "Value": "sa-east-1"
               },
+              "sa-west-1": {
+                "Value": "sa-west-1"
+              },
               "us-east-1": {
                 "Value": "us-east-1"
               },
@@ -81815,6 +83202,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "ec2.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "ec2.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -82543,6 +83939,15 @@
               "Value": "https://aws.amazon.com/architecture/well-architected/agent/"
             },
             "regions": {
+              "ap-northeast-1": {
+                "Value": "ap-northeast-1",
+                "endpoint": {
+                  "Value": "wellarchitected-agent.ap-northeast-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
               "ap-northeast-2": {
                 "Value": "ap-northeast-2",
                 "endpoint": {
@@ -82592,6 +83997,15 @@
                 "Value": "eu-central-1",
                 "endpoint": {
                   "Value": "wellarchitected-agent.eu-central-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "eu-north-1": {
+                "Value": "eu-north-1",
+                "endpoint": {
+                  "Value": "wellarchitected-agent.eu-north-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
@@ -83872,6 +85286,15 @@
                 "Value": "sa-east-1",
                 "endpoint": {
                   "Value": "xray.sa-east-1.amazonaws.com"
+                },
+                "protocols": {
+                  "Value": "HTTPS"
+                }
+              },
+              "sa-west-1": {
+                "Value": "sa-west-1",
+                "endpoint": {
+                  "Value": "xray.sa-west-1.amazonaws.com"
                 },
                 "protocols": {
                   "Value": "HTTPS"
